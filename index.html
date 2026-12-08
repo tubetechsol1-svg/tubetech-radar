@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TubeTech Radar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><img src="icon.png" alt="TubeTech Radar icon"><h1>TubeTech Radar</h1></header>
+<p class="muted">A local research app for macOS: small channels and recent videos that are doing unusually well, across languages.</p>
+<nav><a href="index.html">About</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
+
+<h2>What it does</h2>
+<p>TubeTech Radar helps a YouTube creator decide what to research and make next. It searches public YouTube metadata in 18 languages through the YouTube Data API v3 and shows:</p>
+<ul>
+  <li>small and new channels</li>
+  <li>recently published long-form videos</li>
+  <li>the title formats they use</li>
+</ul>
+<p>Every result keeps its YouTube attribution and links back to youtube.com. Thumbnails are shown unaltered. No video or audio is ever downloaded or re-hosted.</p>
+
+<h2>How it works</h2>
+<ul>
+  <li><strong>Local only:</strong> a desktop app (Tauri + Rust + SQLite) on the user's Mac. There is no server, no account system, no cloud database and no advertising.</li>
+  <li><strong>The user's own API key</strong>, kept in the macOS Keychain. The app uses one Google Cloud project and stays within its quota through a built-in ledger.</li>
+  <li><strong>Policy-first:</strong>
+    <ul>
+      <li>stored YouTube data is refreshed or deleted within 30 days</li>
+      <li>derived metrics are off unless YouTube approves the "Analytics &amp; Reporting" use</li>
+      <li>no YouTube data is sent to any AI service without that approval</li>
+    </ul>
+  </li>
+  <li><strong>Optional background refresh</strong> through a macOS LaunchAgent that the user switches on.</li>
+</ul>
+
+<h2>Availability</h2>
+<p>TubeTech Radar is a private tool for its developer's own research. It is not sold or publicly distributed.</p>
+
+<h2>Contact</h2>
+<p>Ammar Nisar · <a href="mailto:tubetechsol1@gmail.com">tubetechsol1@gmail.com</a></p>
+
+<footer>Uses YouTube API Services: <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> · <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>. TubeTech Radar is not affiliated with, endorsed by or sponsored by YouTube or Google.</footer>
+</main>
+</body>
+</html>

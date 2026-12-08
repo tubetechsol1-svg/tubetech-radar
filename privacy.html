@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · TubeTech Radar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><img src="icon.png" alt=""><h1>TubeTech Radar — Privacy Policy</h1></header>
+<p class="muted">Effective 8 December 2026 · Applies to TubeTech Radar 1.0 for macOS</p>
+<nav><a href="index.html">About</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
+
+<h2>1. Who we are</h2>
+<p>TubeTech Radar is a personal macOS desktop application. Ammar Nisar develops and operates it as a research tool for finding small and new YouTube channels and recent videos across languages. It runs entirely on the user's own Mac. There is no TubeTech Radar server, account system or cloud service.</p>
+
+<h2>2. YouTube API Services</h2>
+<p>TubeTech Radar uses <strong>YouTube API Services</strong>, specifically the YouTube Data API v3.</p>
+<ul>
+  <li>Using TubeTech Radar means you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</li>
+  <li>YouTube's handling of data is described in the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>.</li>
+</ul>
+
+<h2>3. What information the app accesses and collects</h2>
+<table>
+<tr><th>Information</th><th>Source</th><th>Purpose</th></tr>
+<tr><td>Public video and channel metadata: titles, descriptions, publish dates, durations, thumbnail URLs, default language, category</td><td>YouTube Data API v3 (search, videos, channels, playlist items, categories, languages, regions)</td><td>To show research results and link back to YouTube</td></tr>
+<tr><td>Public statistics: view, like, comment and subscriber counts, as YouTube returns them</td><td>YouTube Data API v3</td><td>To compare and filter results</td></tr>
+<tr><td>The YouTube Data API key the user enters</td><td>The user</td><td>To authenticate requests. It is stored only in the macOS Keychain</td></tr>
+<tr><td>The user's own settings, saved items, tags, notes and feedback</td><td>The user</td><td>To organise the user's research</td></tr>
+<tr><td>Operational counters: number of requests, quota used, errors</td><td>The app itself</td><td>To stay within YouTube's quota and to diagnose problems</td></tr>
+</table>
+<p>TubeTech Radar uses an API key only:
+</p>
+<ul>
+  <li>There is no "Sign in with Google".</li>
+  <li>It requests no OAuth access to anyone's YouTube or Google account.</li>
+  <li>It accesses <strong>no Authorized Data</strong>: no private data belonging to any YouTube user.</li>
+  <li>It does not read comments or audience demographics, and it does not download or re-host videos or audio.</li>
+</ul>
+
+<h2>4. Where the information is stored, and for how long</h2>
+<ul>
+  <li><strong>Only on the user's own Mac</strong>, in a local SQLite database in <code>~/Library/Application Support/com.tubetech.radar/</code>. The API key stays in the macOS Keychain. Nothing is uploaded to any server operated by us.</li>
+  <li><strong>Information stored on the user's device:</strong> the app keeps the data described in section 3 in that local database. It uses no cookies, tracking pixels, advertising identifiers or analytics or telemetry SDKs.</li>
+  <li><strong>Retention:</strong> YouTube API data is refreshed or deleted within 30 days by an automatic job, as YouTube's Developer Policies require.
+    <ul>
+      <li>If YouTube approves this app for its "Analytics &amp; Reporting" use, statistics and the app's own derived metrics may be kept for up to 36 months, as that approval allows.</li>
+      <li>Titles, descriptions and other non-statistical data stay on the 30-day rule.</li>
+    </ul>
+  </li>
+  <li>Operational counters hold no YouTube content and are kept for up to 180 days.</li>
+</ul>
+
+<h2>5. How the information is used, processed and shared</h2>
+<ul>
+  <li>The information is used only to help the user research topics, channels and video formats for their own YouTube work.</li>
+  <li><strong>Derived metrics:</strong> any scores, ratios or tags the app calculates are labelled as the app's own estimates and are never presented as YouTube data. They are switched off unless YouTube has approved this use.</li>
+  <li><strong>No selling, no advertising.</strong> We do not sell, rent or share user information or YouTube API data with third parties for any purpose. The app shows no advertisements and lets no third party serve content.</li>
+  <li><strong>Optional AI analysis (off by default).</strong> The user may choose to analyse their own notes or texts with their own installation of Claude Code (Anthropic).
+    <ul>
+      <li>This happens only when the user starts it.</li>
+      <li>The app never sends YouTube API data to Claude Code unless YouTube has explicitly approved that use for this app.</li>
+      <li>When text is sent, Anthropic's own terms and privacy policy apply to it.</li>
+    </ul>
+  </li>
+  <li><strong>Network connections:</strong> the app connects only to YouTube's API and image servers (googleapis.com, ytimg.com) and, if the user starts an analysis, to Anthropic through Claude Code.</li>
+</ul>
+
+<h2>6. Your choices and deleting data</h2>
+<ul>
+  <li>You can delete the API key at any time in the app (Data Providers → Remove) or in Keychain Access.</li>
+  <li>You can delete all stored data by removing the folder <code>~/Library/Application Support/com.tubetech.radar/</code>, or by running the included uninstaller with its delete-data option.</li>
+  <li>Because TubeTech Radar does not use Google sign-in, there is no account access to revoke. If you have connected any other application to your Google account, you can review and revoke its access on the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>.</li>
+</ul>
+
+<h2>7. This website</h2>
+<p>This page is hosted on GitHub Pages. GitHub may log technical information about visits, such as IP addresses, as described in the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. The site itself sets no cookies and loads no third-party scripts.</p>
+
+<h2>8. Changes and contact</h2>
+<p>If this policy changes, the new version is posted on this page with a new effective date. Questions or complaints about TubeTech Radar's privacy practices: <a href="mailto:tubetechsol1@gmail.com">tubetechsol1@gmail.com</a>.</p>
+
+<footer>TubeTech Radar is an independent application. It is not affiliated with, endorsed by or sponsored by YouTube or Google. YouTube is a trademark of Google LLC.</footer>
+</main>
+</body>
+</html>
